@@ -3,9 +3,9 @@
 </p>
 
 # GeoGuessr Location Overlay 🗺️
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-yellow.svg)](LICENSE)
 
-**A stealthy, open-source Chrome extension that reveals your real in-game coordinates on GeoGuessr — safely, instantly, and undetectably.**  
+**A stealthy, source-available Chrome extension that reveals your real in-game coordinates on GeoGuessr — safely, instantly, and undetectably.**
 Use it to learn. Or use it to win. Your call.
 
 ---
@@ -27,7 +27,7 @@ This extension intercepts GeoGuessr’s internal map data and extracts the exact
 
 Yes. It’s:
 - 📦 **Fully client-side** — runs in your browser only
-- 🔒 **Open-source** — no obfuscation or weird calls
+- 🔒 **Source-available** — no obfuscation or weird calls
 - 🕵️ **Undetectable by GeoGuessr** — does not click, inject, or tamper
 - 🛡️ **0% ban risk** if used smart (just don’t stream it visibly)
 
@@ -89,7 +89,7 @@ You **cannot get banned** just for using it — unless you blatantly cheat on st
 
 ## 🛡 License
 
-MIT License — free to use, modify, or distribute.
+See [MITNC-1.0](LICENSE) for permissions and restrictions.
 See `LICENSE` for full terms.
 
 ---
